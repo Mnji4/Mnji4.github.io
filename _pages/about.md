@@ -25,12 +25,6 @@ redirect_from:
 
 ## Selected Research
 
-### Trajectory-Based Credit Assignment
-
-*Manuscript under review at NeurIPS 2026*
-
-I study long-horizon credit assignment in cooperative multi-agent systems. I proposed a trajectory-based method that aggregates delayed feedback along entity trajectories for multi-intersection traffic signal control.
-
 ### Hierarchical Reinforcement Learning for Game AI
 
 I developed a goal-conditioned hierarchical RL framework that decomposes long-horizon decision making into high-level strategy and low-level control, together with reward shaping, curriculum learning, and self-play.
